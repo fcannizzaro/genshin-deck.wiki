@@ -7,12 +7,17 @@
 3. go to Application > Cookies and copy `ltoken` and `ltuid` 
 
 > ![image](https://user-images.githubusercontent.com/6225939/176771144-882a2cd1-6916-4323-b6ff-cd0f3405531b.png)
->
-> or run
->
+
+or run
+
 >```js
 >document.cookie.split("; ").forEach(b=>{let[a,...c]=b.split("=");["ltuid","ltoken"].includes(a)&&console.log(a,c[0])})
 >```
+> that will print
+> ```
+> ltoken YOUR-LTOKEN-HERE
+> ltuid YOUR-LTUID-HERE
+> ```
 
 ## Stream Deck
 Compile with your `UUID` and the previous extracted fields
